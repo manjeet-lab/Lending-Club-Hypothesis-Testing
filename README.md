@@ -270,7 +270,7 @@ git clone https://github.com/manjeet-lab/Lending-Club-Hypothesis-Testing.git
 **2. Navigate to the project folder**
 
 ```bash
-cd lending-club-hypothesis-testing
+cd Lending-Club-Hypothesis-Testing
 ```
 
 **3. Install the required libraries**
