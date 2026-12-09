@@ -243,13 +243,16 @@ Each business problem follows a structured statistical workflow:
 ## Repository Structure
 
 ```text
-lending-club-hypothesis-testing/
+Lending-Club-Hypothesis-Testing/
 │
 ├── notebooks/
+│   └── Lending_Club_Data_Cleaning_and_Preprocessing.ipynb
 │   └── Lending_Club_Hypothesis_Testing.ipynb
 │
-├── data/
-│   └── README.md
+├── datasets/
+│   └── LoansData_raw
+│   └── data_cleaned   
+│   └── df_cleaned
 │
 ├── README.md
 │
@@ -261,7 +264,7 @@ lending-club-hypothesis-testing/
 **1. Clone the repository**
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/manjeet-lab/Lending-Club-Hypothesis-Testing.git
 ```
 
 **2. Navigate to the project folder**
