@@ -1,0 +1,126 @@
+
+LENDING CLUB - HYPOTHESIS TESTING
+=================================
+
+BUSINESS PROBLEM 1: LOAN AMOUNT VS INTEREST RATE
+
+Statistical Test: Pearson Correlation
+
+Result:
+- Pearson Correlation (r): 0.3178
+- P-value: 7.73e-57
+
+Insight:
+A weak positive linear relationship was observed between
+the requested loan amount and interest rate.
+
+Conclusion:
+The business claim that higher loan amounts are associated
+with lower interest rates is not supported by the analysis.
+The observed relationship is positive instead.
+
+
+BUSINESS PROBLEM 2: LOAN LENGTH VS INTEREST RATE
+
+Statistical Test: Independent Two-Sample Welch's T-Test
+
+Results:
+- 36 Months Average Interest Rate: 12.20%
+- 60 Months Average Interest Rate: 16.34%
+- 36 Months Sample Size: 1882
+- 60 Months Sample Size: 491
+
+Insight:
+60-month loans have a higher average interest rate than
+36-month loans, with a difference of approximately
+4.15 percentage points.
+
+Conclusion:
+There is sufficient statistical evidence that average
+interest rates differ between 36-month and 60-month loans.
+
+
+BUSINESS PROBLEM 3: LOAN PURPOSE VS INTEREST RATE
+
+Statistical Test: One-Way ANOVA
+
+Results:
+- Lowest Average Interest Rate:
+  Renewable Energy - 9.88%
+
+- Highest Average Interest Rate:
+  Debt Consolidation - 13.49%
+
+Insight:
+Average interest rates differ across loan purposes,
+ranging from 9.88% to 13.49%.
+
+Conclusion:
+There is sufficient statistical evidence that average
+interest rates differ across loan purposes.
+
+Note:
+Renewable Energy has only 4 observations, so its average
+should be interpreted cautiously.
+
+
+BUSINESS PROBLEM 4: FICO SCORE VS HOME OWNERSHIP
+
+Statistical Test: Independent Two-Sample Welch's T-Test
+(One-Tailed)
+
+Data Grouping:
+- Homeowners: Own + Mortgage
+- Renters: Rent
+- Other: Excluded
+
+Results:
+- Homeowners Average FICO Score: 709.87
+- Renters Average FICO Score: 700.93
+- Homeowners Sample Size: 1258
+- Renters Sample Size: 1110
+
+Insight:
+Homeowners have a higher average FICO score than renters,
+with a difference of approximately 8.94 points.
+
+Conclusion:
+There is sufficient statistical evidence that homeowners
+have higher average FICO scores than renters.
+
+
+OVERALL FINDINGS
+================
+
+1. Loan amount and interest rate show a weak positive
+   linear relationship.
+
+2. 60-month loans have a higher average interest rate
+   than 36-month loans.
+
+3. Average interest rates vary across different
+   loan purposes.
+
+4. Homeowners have a higher average FICO score
+   than renters.
+
+
+STATISTICAL DECISION RULE
+=========================
+
+Significance Level (Alpha): 0.05
+
+- P-value < 0.05: Reject Null Hypothesis (H0).
+- P-value >= 0.05: Fail to Reject Null Hypothesis (H0).
+
+
+IMPORTANT NOTES
+===============
+
+- Correlation does not imply causation.
+- Statistical significance does not always mean
+  practical significance.
+- ANOVA identifies whether at least one group mean differs.
+- Further post-hoc testing is required to identify
+  exactly which loan-purpose groups differ.
+- Results depend on the dataset and its cleaning process.
